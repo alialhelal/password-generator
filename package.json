@@ -1,0 +1,15 @@
+{
+  "name": "strong-password-generator",
+  "version": "1.0.0",
+  "description": "تطبيق ويب بسيط لتوليد كلمات مرور قوية",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
